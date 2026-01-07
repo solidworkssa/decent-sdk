@@ -1,4 +1,4 @@
-# Decent SDK [WIP]
+# Decent SDK
 
 A unified SDK for the Decent API that works in both Node.js and React environments.
 
@@ -71,3 +71,11 @@ bun run build
 #  requirement: configure decent-offchain locally.
 bun test
 ```
+
+## Community & Contributing
+
+We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
+
+- **License**: [MIT](LICENSE)
+- **Code of Conduct**: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- **Security**: [SECURITY.md](SECURITY.md)
