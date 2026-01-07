@@ -2,7 +2,7 @@ import { execSync } from 'child_process';
 import { join } from 'path';
 import { readdir, stat } from 'fs/promises';
 
-console.log('🔨 Building decent-sdk...');
+console.log('Building decent-sdk...');
 
 const external = ['react', 'react-dom', '@tanstack/react-query'];
 
@@ -50,7 +50,7 @@ execSync('tsc --project tsconfig.cjs.json', { stdio: 'inherit' });
 // Verify exports
 console.log('Verifying exports are correctly built...');
 try {
-  console.log('📊 Build statistics:');
+  console.log('Build statistics:');
 
   const countFilesInDir = async (dir: string): Promise<number> => {
     let count = 0;
@@ -77,7 +77,7 @@ try {
   for (const dir of dirs) {
     const files = await readdir(dir);
     if (files.length > 0) {
-      console.log(`✅ ${dir}: ${files.length} files`);
+      console.log(`${dir}: ${files.length} files`);
     } else {
       throw new Error(`Directory ${dir} is empty or doesn't exist`);
     }
@@ -88,4 +88,4 @@ try {
   process.exit(1);
 }
 
-console.log('✅ Build completed successfully.');
+console.log('Build completed successfully.');
